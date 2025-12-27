@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #bc5e7f, #a94b6f);
+}
+
+/* Player */
+.player-container {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Album Art */
+.album-art img {
+    width: 220px;
+    height: 220px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* Text */
+.song-title {
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.artist-name {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Hide checkbox */
+#play-toggle {
+    display: none;
+}
+
+/* Play Button */
+.play-btn {
+    width: 70px;
+    height: 70px;
+    background: #9a4181;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+/* Button interaction */
+.play-btn:hover {
+    transform: scale(1.08);
+}
+
+.play-btn:active {
+    transform: scale(0.95);
+}
+
+/* Play icon */
+.play-btn::before {
+    content: "▶";
+    color: white;
+    font-size: 2rem;
+    position: absolute;
+    top: 50%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+}
+
+/* Pause icon when toggled */
+#play-toggle:checked + .play-btn::before {
+    content: "⏸";
+    left: 50%;
+}
+
+/* Hide audio UI but keep functionality */
+audio {
+    width: 100%;
+    margin-top: 10px;
+    accent-color: #764ba2;
+}

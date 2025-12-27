@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Interactive Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player-container">
+
+    <div class="album-art">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyO5t44JGmJAcZOI-5KYNuVr5tkhqBfzXLFQ&s" alt="Album Art">
+    </div>
+
+    <h1 class="song-title">City Lights</h1>
+    <p class="artist-name">M83</p>
+
+    <!-- Hidden checkbox for CSS toggle -->
+    <input type="checkbox" id="play-toggle">
+
+    <!-- Play / Pause Button -->
+    <label for="play-toggle" class="play-btn"></label>
+
+    <!-- Real Audio (hidden but functional) -->
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+</div>
+
+</body>
+</html>
